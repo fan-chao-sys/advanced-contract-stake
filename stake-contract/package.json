@@ -2,9 +2,10 @@
   "name": "MetaNode-contract",
   "version": "1.0.0",
   "description": "",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "hardhat test --config hardhat.config.cjs"
   },
   "keywords": [],
   "author": "",
@@ -20,7 +21,7 @@
     "@typechain/ethers-v6": "^0.5.0",
     "@typechain/hardhat": "^9.0.0",
     "chai": "^4.2.0",
-    "dotenv": "^16.4.5",
+    "dotenv": "^16.6.1",
     "ethers": "^6.4.0",
     "hardhat": "^2.22.8",
     "hardhat-deploy": "^0.14.0",

@@ -741,9 +741,7 @@ function deposit(uint256 _pid, uint256 _amount) public whenNotPaused checkPid(_p
 
     IERC20(pool_.stTokenAddress).safeTransferFrom(msg.sender, address(this), _amount); // 安全地从用户账户转移代币到合约
 
-    user_.stAmount
-
- += _amount; // 更新用户的质押代币数量
+    user_.stAmount += _amount; // 更新用户的质押代币数量
     pool_.stTokenAmount += _amount; // 更新池中的总质押代币数量
 
     emit Deposit(msg.sender, _pid, _amount); // 触发质押事件

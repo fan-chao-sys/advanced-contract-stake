@@ -1,0 +1,30 @@
+————————————————————————————— 启动项目前端页面步骤 ———————————————————————————————————————
+# 1. 进入前端目录
+cd stake-fe
+
+# 2. 启动前端（如果依赖已安装，直接启动即可）
+npm run dev
+
+# 3. 访问 http://localhost:3000
+
+
+[因为合约第一次已部署至sepolia链上测试环境并已持久化存储，所以每次启动项目只需要启动前端项目运行即可！]
+
+# 已部署链上-合约地址:
+所有合约已部署到 Sepolia 测试网，可以在 Etherscan 上查看：
+MetaNodeToken: https://sepolia.etherscan.io/address/0xc41A713D08b3EA1a77dEd4e500b83a58beE95944
+MetaNodeStake: https://sepolia.etherscan.io/address/0x4B8E2294A0785a87321B35C27cbB576CA57F3570
+
+
+
+
+
+
+—————————————————————————— 本地执行 90% 覆盖测试用例步骤 ——————————————————————————————————
+# 1. 进入合约目录
+cd stake-contract
+
+# 2. 运行全覆盖测试（49个测试用例）
+npm test -- test/01_MetaNodeStakeTest.js
+npm test -- test/02_fullCoverageTest.js
+

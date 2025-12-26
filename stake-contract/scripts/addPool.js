@@ -1,7 +1,7 @@
 const { ethers } = require("hardhat");
 
 async function main() {
-  const MetaNodeStake = await ethers.getContractAt("MetaNodeStake", "0xF136927bB54709e548fC77F7ee9947b5Ef3136ff");
+  const MetaNodeStake = await ethers.getContractAt("MetaNodeStake", "0x4B8E2294A0785a87321B35C27cbB576CA57F3570");
 
   // 用于本地测试: 本地跑了 npx hardhat node, 
   // 接着运行了另一个终端跑了: npx hardhat run scripts/deploy.js --network localhost, 生成了部署在本地的合约0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512
